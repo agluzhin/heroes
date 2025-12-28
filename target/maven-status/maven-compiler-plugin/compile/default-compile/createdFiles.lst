@@ -1,0 +1,5 @@
+programs\SimulateBattleImpl.class
+programs\GeneratePresetImpl.class
+programs\GeneratePresetImpl$Coordinates.class
+programs\SuitableForAttackUnitsFinderImpl.class
+programs\UnitTargetPathFinderImpl.class
